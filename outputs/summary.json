@@ -1,0 +1,61 @@
+{
+  "data": "SEEDED SYNTHETIC transactions (not real customers)",
+  "transactions": 314114,
+  "customers_modelled": 11989,
+  "churn_rate": 0.1305,
+  "best_k": 3,
+  "silhouette_by_k": {
+    "3": 0.3945,
+    "4": 0.3804,
+    "5": 0.3609,
+    "6": 0.3521,
+    "7": 0.3608,
+    "8": 0.3694
+  },
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.9245,
+      "pr_auc": 0.6535
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.9549,
+      "pr_auc": 0.8471
+    }
+  },
+  "confusion_matrix_gb_at_0.5": [
+    [
+      2577,
+      30
+    ],
+    [
+      113,
+      278
+    ]
+  ],
+  "segment_profiles": [
+    {
+      "segment": 0,
+      "customers": 3759,
+      "recency": 131.0,
+      "frequency": 6.0,
+      "monetary": 420.02,
+      "churn_rate": 0.382
+    },
+    {
+      "segment": 1,
+      "customers": 3610,
+      "recency": 8.0,
+      "frequency": 35.0,
+      "monetary": 6061.34,
+      "churn_rate": 0.0
+    },
+    {
+      "segment": 2,
+      "customers": 4620,
+      "recency": 21.0,
+      "frequency": 16.0,
+      "monetary": 1616.306,
+      "churn_rate": 0.027
+    }
+  ]
+}

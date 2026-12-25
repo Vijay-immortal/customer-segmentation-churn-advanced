@@ -1,0 +1,4 @@
+segment,customers,recency,frequency,monetary,churn_rate
+0,3759,131.0,6.0,420.02,0.382
+1,3610,8.0,35.0,6061.34,0.0
+2,4620,21.0,16.0,1616.306,0.027
