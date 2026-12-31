@@ -1,0 +1,4 @@
+segment,customers,median_recency_days,median_frequency,median_monetary,churn_rate_pct,action
+at_risk,3759,131,6,420.02,38.2,Win-back call/message before they disappear; do not discount blindly
+core,4620,21,16,1616.31,2.7,Protect with service and relevant offers; watch recency drift
+high_value,3610,8,35,6061.34,0.0,Protect; early access and priority support; no churn discount needed

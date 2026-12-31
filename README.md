@@ -26,3 +26,6 @@ python -m pytest tests -q
 Synthetic behaviour types make separation easier than real retail data; treat AUCs as pipeline validation, not a business claim. Next step on real data: calibration curve, cost-based threshold, survival model.
 ## Recruiter talking points
 Time-split label design; why PR-AUC over accuracy; silhouette-based k; segment→action mapping (win-back the 38%-churn segment, protect high-value).
+
+## Update 2026-12-31 — segment action plan
+Churn concentrates, it does not spread evenly: at-risk segment (3,759 customers, median recency 131d) churned 38.2%, core 2.7%, high-value 0.0%. Added `outputs/segment_action_plan.csv` mapping each segment to its action: win-back the at-risk group before they disappear, watch recency drift in core, protect high-value without churn discounts.
